@@ -39,6 +39,14 @@ body{
   font-weight: bold;
 
 }
+.main h1{
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+.main p{
+  color: var(--secondary-text);
+  font-weight: bold;
+}
 .main{
   display: flex;
   flex-direction: column;
