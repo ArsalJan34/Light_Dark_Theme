@@ -1,0 +1,46 @@
+:root {
+  --base-color: white;
+  --text-color: black;
+  --secondary-text: brown;
+  --primary-color: gray;
+  --accent-color: blue;
+}
+.darkmode{
+  --base-color: black;
+  --text-color: white;
+  --secondary-text: rgb(229, 154, 113);
+  --primary-color:gray;
+  --accent-color: lightblue;
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+    text-decoration: none;
+}
+html{
+  font-family: 'Courier New', Courier, monospace;
+}
+body{
+  height: 100vh;
+  background-color: var(--base-color);
+  color: var(--text-color);
+}
+.header{
+  background: var(--primary-color);
+  padding: 10px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.navbar a {
+  color:var(--text-color);
+  font-size: 20px;
+  font-weight: bold;
+
+}
+.main{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
