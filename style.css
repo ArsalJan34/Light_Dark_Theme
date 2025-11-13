@@ -30,7 +30,7 @@ body{
   background: var(--primary-color);
   padding: 10px 20px;
   display: flex;
-  justify-content: center;
+  justify-content: space-around;
   align-items: center;
 }
 .navbar a {
@@ -55,4 +55,32 @@ body{
       position: absolute;
       top: 40%;
       left: 8%;
+}
+#theme-switch{
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  color: var(--base-color);
+
+}
+#theme-switch .btn{
+  background: white;
+  color: var(--text-color);
+
+}
+#theme-switch .btn:last-child{
+  background:black;
+  color: var(--base-color);
+  display: none;
+}
+.darkmode #theme-switch .btn{
+  background: black;
+  color: var(--base-color);
+}
+.darkmode #theme-switch .btn:last-child{
+  background:white;
+  color: var(--text-color);
+  display: block;
 }
